@@ -1,0 +1,25 @@
+# Core Python libraries
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# Deep learning
+torch
+torchvision
+torchaudio
+
+# Image processing
+opencv-python
+Pillow
+
+# Grad-CAM visualization
+grad-cam
+
+# Web / deployment (optional)
+streamlit
+flask
+
+# Utilities
+tqdm
